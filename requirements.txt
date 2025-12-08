@@ -1,0 +1,6 @@
+# External dependencies for the CLI tool
+# Use rich for enhanced CLI output formatting
+rich==13.7.0
+
+# Testing dependencies
+pytest==9.0.1
